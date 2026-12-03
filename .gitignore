@@ -1,0 +1,6 @@
+# Keep real GPX files (they reveal locations) out of the repository.
+*.gpx
+
+__pycache__/
+*.pyc
+.DS_Store
